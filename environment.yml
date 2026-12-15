@@ -1,0 +1,20 @@
+name: nibi
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - numpy>=2.4
+  - pandas>=3.0
+  - scipy>=1.18
+  - scikit-learn>=1.9
+  - rasterio>=1.5
+  - geopandas>=1.1
+  - shapely>=2.1
+  - pyproj>=3.8
+  - matplotlib>=3.11
+  - cartopy>=0.25
+  - scikit-image>=0.26
+  - tqdm
+  - pip
+  # Optional, U-Net supplement only (install separately, see README):
+  #   pip install torch
