@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "NIBI: code and reference data for automated urban area mapping from Landsat 9 imagery"
+type: software
+authors:
+  - family-names: Bouhennache
+    given-names: Rafik
+    affiliation: "Department of Mechanical and Electromechanical Engineering, Faculty of Science and Technology, Mila University, Algeria"
+    email: r.bouhennache@univ-mila.dz
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/Rafikhubgit/nibi-urban-mapping"
+keywords:
+  - remote sensing
+  - built-up index
+  - Landsat 9
+  - urban mapping
+    classification
+preferred-citation:
+  type: article
+  title: "Automated Urban Area Mapping from Landsat 9 Imagery Using a New Improved Built-up Index (NIBI)"
+  authors:
+    - family-names: Bouhennache
+      given-names: Rafik
+  journal: "Remote Sensing Letters"
+  year: 2026

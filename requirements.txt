@@ -1,0 +1,15 @@
+# NIBI - minimal requirements (tested with the versions below on Windows/Anaconda and Termux/micromamba)
+numpy>=2.4
+pandas>=3.0
+scipy>=1.18
+scikit-learn>=1.9
+rasterio>=1.5
+geopandas>=1.1
+shapely>=2.1
+pyproj>=3.8
+matplotlib>=3.11
+cartopy>=0.25        # only for the study-area map (Figure 1)
+scikit-image>=0.26
+tqdm>=4.68
+# Optional: only for the U-Net supplement (unet_supplement1.py)
+# torch>=2.12
