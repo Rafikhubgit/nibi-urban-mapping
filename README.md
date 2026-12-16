@@ -156,8 +156,7 @@ python ge_metrics.py --cmp compare_utm_new/compare_indices_vs_svm.csv --points t
 ## Citation
 
 See `CITATION.cff`. The archived version of this repository and the reference data have DOIs on Zenodo:
-`[DOI of the code record]` (code) and `[DOI of the data record]` (ROI, windows, SVM maps, Google Earth points).
-
+ https://doi.org/10.5281/zenodo.25252625; all versions: https://doi.org/10.5281/zenodo.25252624.
 ## Licence
 
 Code: MIT (see `LICENSE`). Reference data: CC BY 4.0. Landsat 9 data courtesy of the U.S. Geological Survey;
