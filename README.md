@@ -1,8 +1,8 @@
-# NIBI: automated urban area mapping from Landsat 9 imagery
+New Improved Built-up Index (NIBI) for Built-up Area Mapping from Landsat 9 Imagery: Evaluation in Three Contrasting Cities
 
 Code and reference data accompanying the manuscript
 
-> R. Bouhennache, *Automated Urban Area Mapping from Landsat 9 Imagery Using a New Improved Built-up Index (NIBI)*, Remote Sensing Letters (under revision).
+> R. Bouhennache, *New Improved Built-up Index (NIBI) for Built-up Area Mapping from Landsat 9 Imagery: Evaluation in Three Contrasting Cities*, Remote Sensing Letters (under revision).
 
 NIBI is computed from Landsat 9 Collection 2 Level-2 surface reflectance:
 
